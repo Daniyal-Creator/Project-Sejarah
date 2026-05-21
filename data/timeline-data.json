@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "Jejak Zaman",
+    "subtitle": "Timeline Dampak Penjajahan terhadap Indonesia",
+    "version": "1.0.0"
+  },
+
+  "introduction": {
+    "title": "Nusantara Sebelum Penjajahan",
+    "content": "Sebelum kedatangan bangsa-bangsa Eropa, Nusantara merupakan salah satu kawasan paling makmur dan strategis di dunia. Kepulauan yang membentang lebih dari 5.000 kilometer dari Sabang hingga Merauke ini dihuni oleh ratusan suku bangsa dengan kebudayaan, bahasa, dan sistem pemerintahan yang beragam. Nusantara dikenal sebagai 'Zamrud Khatulistiwa' — tanah yang kaya rempah-rempah seperti cengkeh, pala, lada, dan kayu manis, komoditas yang diperjualbelikan setara harga emas di pasar dunia. Di atas kekayaan ini berdiri kerajaan-kerajaan besar yang disegani: Sriwijaya menguasai jalur perdagangan maritim Asia Tenggara selama berabad-abad, Majapahit di bawah Gajah Mada menyatukan hampir seluruh kepulauan, sementara Kesultanan Malaka, Demak, Ternate, dan Tidore membentuk jaringan politik dan perdagangan yang kompleks. Pedagang Arab, Cina, India, dan Melayu telah lama berdagang secara damai di pelabuhan-pelabuhan Nusantara, melahirkan akulturasi budaya yang kaya. Namun kedamaian ini terusik saat kapal-kapal Eropa muncul di cakrawala — membawa ambisi menguasai rempah yang perlahan berubah menjadi penjajahan lebih dari empat abad.",
+    "highlights": [
+      "Kerajaan maritim terbesar di Asia Tenggara — Sriwijaya & Majapahit",
+      "Pusat perdagangan rempah dunia yang diperebutkan bangsa-bangsa",
+      "Ratusan kerajaan dan kesultanan dengan sistem pemerintahan maju",
+      "Jalur niaga internasional yang menghubungkan Timur dan Barat"
+    ]
+  },
+
+  "eras": [
+    {
+      "id": "portugis",
+      "name": "Portugis & Spanyol",
+      "period": "1511 – 1602",
+      "color": "#2563EB",
+      "summary": "Bangsa Eropa pertama yang tiba di Nusantara. Portugis menaklukkan Malaka pada 1511 dan mengincar monopoli perdagangan rempah Maluku. Selama 91 tahun, mereka meninggalkan jejak budaya, agama, dan sistem perdagangan yang mengubah wajah Nusantara selamanya.",
+      "impacts": {
+        "ekonomi": {
+          "title": "Dampak Ekonomi",
+          "content": "Kedatangan Portugis ke Nusantara pada 1511 membawa perubahan fundamental dalam sistem ekonomi. Dengan menaklukkan Malaka — pusat perdagangan terpenting Asia Tenggara — Portugis menghancurkan jejaring niaga multilateral yang sudah berjalan selama berabad-abad antara pedagang Nusantara, Arab, Melayu, dan Cina. Portugis mendirikan sistem monopoli perdagangan (Estado da India) yang memaksa para pedagang Nusantara menjual rempah-rempah hanya kepada mereka, dengan harga yang ditetapkan sepihak. Di Maluku, mereka membangun benteng di Ternate (1522) untuk mengamankan akses ke cengkeh dan pala. Setiap penduduk diwajibkan menyerahkan sejumlah rempah kepada Portugis setiap tahun sebagai pajak. Meskipun demikian, kehadiran Portugis juga memperkenalkan komoditas baru dari Amerika: jagung, singkong, cabai, dan tembakau — tanaman yang kemudian menjadi bagian penting dari pertanian Nusantara.",
+          "key_points": [
+            "Monopoli perdagangan rempah di Maluku melalui sistem Estado da India",
+            "Penghancuran jalur perdagangan tradisional Nusantara-Arab-Cina",
+            "Sistem pajak rempah wajib bagi setiap penduduk di wilayah kekuasaan",
+            "Pengenalan tanaman baru dari Amerika: jagung, singkong, cabai",
+            "Penurunan drastis harga yang diterima petani rempah lokal"
+          ],
+          "stats": [
+            { "value": "91", "unit": "tahun", "label": "Masa kekuasaan di Maluku" },
+            { "value": "1511", "unit": "Masehi", "label": "Tahun Malaka jatuh ke tangan Portugis" }
+          ],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80",
+            "alt": "Rempah-rempah cengkeh dan pala di pasar — komoditas utama yang menjadi alasan Portugis datang ke Nusantara",
+            "caption": "Rempah-rempah Nusantara — cengkeh dan pala dari Maluku, komoditas yang nilainya setara emas di Eropa abad ke-16"
+          }
+        },
+        "sosial": {
+          "title": "Dampak Sosial",
+          "content": "Kehadiran Portugis memperkenalkan hierarki sosial berbasis ras dan agama yang sebelumnya tidak dikenal di Nusantara. Portugis secara aktif melakukan penyebaran agama Katolik di wilayah kekuasaannya. Misi Yesuit dipimpin Fransiskus Xaverius melakukan penginjilan di Maluku sekitar 1546-1547, menciptakan komunitas Kristen baru yang hingga kini mempertahankan tradisi tersebut dengan nama-nama keluarga bernuansa Portugis. Kebijakan Portugis yang berpihak pada raja atau sultan tertentu menciptakan perpecahan politik di antara kerajaan-kerajaan Maluku. Persaingan antara Ternate dan Tidore — yang masing-masing didukung Portugis dan Spanyol — memperparah konflik internal. Kawin campur antara Portugis dan penduduk lokal menghasilkan komunitas mestizo yang dikenal sebagai 'moradores' — golongan masyarakat baru dengan status sosial khusus, menjadi awal proses percampuran budaya yang akan terus berlangsung sepanjang era penjajahan.",
+          "key_points": [
+            "Penyebaran agama Katolik di Maluku oleh misi Yesuit",
+            "Terbentuknya komunitas Kristen dengan nama keluarga Portugis",
+            "Perpecahan kerajaan Maluku (Ternate vs Tidore)",
+            "Lahirnya komunitas mestizo (moradores) dari kawin campur",
+            "Segregasi sosial berbasis agama dan asal-usul"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=700&q=80",
+            "alt": "Gereja tua peninggalan era kolonial Portugis — simbol penyebaran agama Katolik di Nusantara",
+            "caption": "Gereja-gereja yang dibangun misionaris Yesuit di Maluku abad ke-16 — warisan Fransiskus Xaverius yang masih berdiri hingga kini"
+          }
+        },
+        "budaya": {
+          "title": "Dampak Budaya",
+          "content": "Jejak budaya Portugis di Nusantara terasa hingga hari ini dalam bentuk kata-kata serapan, tradisi musik, dan nama-nama keluarga. Dalam bidang bahasa, Portugis meninggalkan ratusan kata serapan yang masuk ke bahasa Melayu dan kemudian bahasa Indonesia: 'keju' (queijo), 'meja' (mesa), 'jendela' (janela), 'bendera' (bandeira), 'gereja' (igreja), 'garpu' (garfo), dan 'sepatu' (sapato). Bahasa Melayu-Portugis kreol digunakan sebagai bahasa perdagangan di banyak pelabuhan. Di bidang musik, pengaruh Portugis melahirkan musik keroncong — genre yang identik dengan Indonesia hingga hari ini — yang berakar dari musik fado Portugis yang dibawa para pelaut. Dalam arsitektur, benteng-benteng Portugis seperti Benteng São João di Ternate menjadi model pembangunan benteng berikutnya. Gaya arsitektur gereja dan kapel Portugis juga memengaruhi bangunan keagamaan di wilayah yang mereka pengaruhi.",
+          "key_points": [
+            "Ratusan kata serapan Portugis dalam Bahasa Indonesia (meja, jendela, gereja, bendera)",
+            "Akar musik keroncong berasal dari musik fado Portugis",
+            "Arsitektur benteng dan gereja bergaya Eropa pertama di Nusantara",
+            "Bahasa Melayu-Portugis kreol sebagai bahasa perdagangan"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=700&q=80",
+            "alt": "Alat musik gitar dan ukulele — warisan budaya Portugis yang melahirkan tradisi musik keroncong Indonesia",
+            "caption": "Pengaruh musik Portugis melahirkan keroncong — genre musik Indonesia yang hidup hingga abad ke-21"
+          }
+        },
+        "politik": {
+          "title": "Dampak Politik",
+          "content": "Secara politik, kehadiran Portugis menandai dimulainya intervensi kekuatan asing dalam sistem pemerintahan kerajaan-kerajaan Nusantara. Dengan keunggulan militer — terutama teknologi persenjataan — Portugis mampu mendikte kebijakan politik kepada kerajaan yang lebih lemah. Penaklukan Malaka pada 1511 menghancurkan salah satu pusat perdagangan dan politik terpenting di Asia Tenggara. Kejatuhan Malaka menyebarkan diaspora pedagang Muslim ke seluruh Nusantara, memperkuat penyebaran Islam di berbagai kerajaan lain dan mendorong terbentuknya blok anti-Portugis berbasis agama Islam. Di Maluku, Portugis mengintervensi sistem suksesi kerajaan dengan mendukung calon sultan pro-Portugis. Ketika Sultan Hairun dari Ternate mencoba membebaskan diri, ia dibunuh secara licik oleh kapten Portugis pada 1570 — memicu Perang Ternate yang berlangsung puluhan tahun. Portugis memperkenalkan konsep 'perjanjian dagang' yang sesungguhnya merupakan instrumen subordinasi politik.",
+          "key_points": [
+            "Penaklukan dan penghancuran Kerajaan Malaka (1511)",
+            "Intervensi sistem suksesi kerajaan di Maluku",
+            "Pembunuhan Sultan Hairun Ternate (1570) memicu perang panjang",
+            "Sistem perjanjian dagang sebagai instrumen dominasi politik",
+            "Penyebaran Islam sebagai gerakan anti-Portugis"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1580654842791-460cff2b5aad?auto=format&fit=crop&w=700&q=80",
+            "alt": "Benteng pertahanan batu tua — representasi kekuatan militer Portugis di Nusantara",
+            "caption": "Benteng-benteng Portugis di Ternate dan Tidore — simbol dominasi militer yang mengubah peta kekuasaan Nusantara"
+          }
+        }
+      }
+    },
+    {
+      "id": "voc",
+      "name": "VOC — Belanda",
+      "period": "1602 – 1799",
+      "color": "#166534",
+      "summary": "Kongsi dagang VOC (Vereenigde Oostindische Compagnie) — korporasi pertama di dunia yang menjual saham — beroperasi seperti negara: memiliki tentara, hak mencetak uang, dan hak mengumumkan perang. Selama 197 tahun, mereka menerapkan monopoli kejam yang memuncak dalam genosida di Banda demi menguasai pala.",
+      "impacts": {
+        "ekonomi": {
+          "title": "Dampak Ekonomi",
+          "content": "VOC yang didirikan 1602 membawa sistem eksploitasi ekonomi yang jauh lebih sistematis dari Portugis. Melalui Hak Oktroi dari pemerintah Belanda, VOC memonopoli seluruh perdagangan antara Eropa dan Asia. Di Nusantara, VOC memiliki hak eksklusif atas perdagangan rempah-rempah, terutama di Maluku. Untuk memastikan harga rempah tetap tinggi di Eropa, VOC menerapkan kebijakan Hongi Tochten (pelayaran Hongi) — armada patroli yang memusnahkan tanaman cengkeh dan pala yang ditanam di luar wilayah yang diizinkan VOC, serta menghukum pedagang yang menjual rempah kepada selain VOC. Kebijakan ini menghancurkan penghidupan rakyat Maluku dan menyebabkan kelaparan massal di Banda pada 1621. VOC juga memperkenalkan sistem Preanger Stelsel — kewajiban petani di Priangan (Jawa Barat) menanam kopi dalam jumlah tertentu — yang menjadi cikal bakal Cultuurstelsel pada era berikutnya.",
+          "key_points": [
+            "Monopoli perdagangan rempah Maluku melalui Hak Oktroi",
+            "Hongi Tochten — pemusnahan tanaman rempah 'ilegal' di Maluku",
+            "Genosida di Banda (1621) — ribuan tewas demi monopoli pala",
+            "Preanger Stelsel — kewajiban tanam kopi di Priangan (cikal bakal Tanam Paksa)",
+            "VOC sebagai korporasi multi-nasional pertama di dunia dengan kekuatan negara"
+          ],
+          "stats": [
+            { "value": "197", "unit": "tahun", "label": "Masa beroperasi VOC" },
+            { "value": "15.000", "unit": "jiwa", "label": "Korban genosida di Banda (1621)" }
+          ],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1568430462989-44163eb1752f?auto=format&fit=crop&w=700&q=80",
+            "alt": "Kapal layar tua di lautan — gambaran armada dagang VOC yang menguasai perdagangan Nusantara selama hampir dua abad",
+            "caption": "Kapal-kapal VOC membawa ribuan tentara dan pedagang ke Nusantara — menegakkan monopoli dengan kekuatan senjata"
+          }
+        },
+        "sosial": {
+          "title": "Dampak Sosial",
+          "content": "Era VOC membawa perubahan sosial dramatis yang sering disertai kekerasan ekstrem. Pembantaian di Kepulauan Banda pada 1621 — diperintahkan Gubernur Jenderal Jan Pieterszoon Coen — merupakan salah satu kejahatan kemanusiaan paling gelap dalam sejarah Indonesia. Hampir seluruh penduduk Banda dibunuh untuk menguasai monopoli pala; sisa yang selamat dijadikan budak. VOC memperkenalkan sistem perbudakan terorganisir. Budak didatangkan dari berbagai penjuru Asia — dari Bali, Sulawesi, Papua, India, hingga Afrika — untuk bekerja di perkebunan dan rumah tangga orang Belanda di Batavia. Pada puncaknya, sekitar separuh penduduk Batavia adalah budak. Stratifikasi sosial di bawah VOC sangat rigid: Eropa di puncak, Eropa-Asia (Mestizo) di lapisan kedua, Asia Kristen (Mardijker) di lapisan ketiga, kemudian orang Cina, dan penduduk lokal di lapisan terbawah — diskriminasi yang meresap dalam setiap aspek kehidupan.",
+          "key_points": [
+            "Genosida Banda (1621) — kejahatan kemanusiaan demi monopoli pala",
+            "Sistem perbudakan terorganisir di Batavia — separuh penduduk adalah budak",
+            "Stratifikasi sosial rigid berbasis ras (Eropa-Mestizo-Mardijker-Cina-Pribumi)",
+            "Kerja paksa (rodi) di seluruh wilayah kekuasaan VOC"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&w=700&q=80",
+            "alt": "Pelabuhan tua dengan gudang-gudang kolonial — menggambarkan kota Batavia yang dibangun VOC sebagai pusat kekuasaan di Asia",
+            "caption": "Batavia (kini Jakarta) dibangun VOC di atas tanah Nusantara — kota yang separuh penduduknya adalah budak"
+          }
+        },
+        "budaya": {
+          "title": "Dampak Budaya",
+          "content": "Masa VOC meninggalkan jejak budaya yang kompleks dan paradoks. Di Batavia, VOC membangun kota bergaya arsitektur Belanda — kanal-kanal (gracht), gudang-gudang besar, dan gedung-gedung bercorak Eropa. Ironi tragisnya, kota ini dibangun di atas tanah yang direbut secara paksa dan dibangun oleh tangan para budak. Tradisi Betawi — identitas penduduk asli Jakarta — lahir sebagai hasil percampuran budaya antara suku-suku Nusantara, Belanda, Cina, Melayu, dan komunitas budak dari berbagai penjuru dunia yang dibawa VOC. Bahasa Betawi merupakan kreolisasi dari berbagai bahasa ini. Masakan Betawi seperti soto Betawi dan bir pletok mencerminkan percampuran kuliner yang kaya. Penyebaran agama Kristen Protestan Calvinis dilakukan VOC di wilayah-wilayah ekonomis penting. Sistem hukum dan administrasi Belanda mulai diterapkan, meletakkan dasar bagi birokrasi yang akan terus berkembang di era berikutnya.",
+          "key_points": [
+            "Arsitektur kota Batavia bergaya Belanda (kini: Kawasan Kota Tua Jakarta)",
+            "Lahirnya identitas dan budaya Betawi dari percampuran multietnis",
+            "Penyebaran Kristen Protestan Calvinis di wilayah kekuasaan",
+            "Pengenalan sistem hukum dan administrasi Eropa"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=80",
+            "alt": "Bangunan kolonial Belanda bergaya Eropa — arsitektur yang menandai kehadiran VOC di Nusantara",
+            "caption": "Arsitektur bergaya Belanda di Batavia — bangunan-bangunan yang masih berdiri sebagai Kota Tua Jakarta hingga hari ini"
+          }
+        },
+        "politik": {
+          "title": "Dampak Politik",
+          "content": "VOC secara sistematis menghancurkan struktur politik kerajaan-kerajaan Nusantara yang tidak kooperatif dan memanipulasi yang lainnya. Strategi utamanya adalah 'divide et impera' — mengadu domba kerajaan-kerajaan yang bersaing untuk kemudian masuk sebagai 'penengah' dan akhirnya menguasai keduanya. Di Jawa, VOC memanfaatkan perang suksesi Kesultanan Mataram. Melalui perjanjian yang dibuat saat kerajaan lemah, VOC memperoleh konsesi demi konsesi wilayah dan hak dagang. Perjanjian Gianti (1755) memecah Mataram menjadi dua — Kasunanan Surakarta dan Kesultanan Yogyakarta — melemahkan kekuatan politik Jawa selamanya. VOC memperkenalkan sistem 'raja-raja bawahan' (vazal): penguasa lokal yang diakui VOC tetapi tunduk pada otoritas VOC dan membayar upeti. Pada akhir abad ke-18, VOC yang dilanda korupsi masif dan salah kelola keuangan akhirnya bangkrut dan dibubarkan 31 Desember 1799.",
+          "key_points": [
+            "Strategi 'divide et impera' (pecah belah kerajaan-kerajaan)",
+            "Perjanjian Gianti (1755) memecah Mataram jadi dua kerajaan",
+            "Sistem raja-raja vazal/bawahan yang wajib membayar upeti",
+            "Manipulasi perang suksesi kerajaan untuk memperluas kekuasaan",
+            "Keruntuhan VOC akibat korupsi masif dan utang — dibubarkan 1799"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1588392382834-a891154bca4d?auto=format&fit=crop&w=700&q=80",
+            "alt": "Benteng pertahanan kuno berbatu — representasi kekuatan militer VOC yang digunakan untuk mendominasi kerajaan-kerajaan Nusantara",
+            "caption": "Benteng-benteng VOC tersebar di seluruh Nusantara — instrumen kekuasaan yang memaksakan perjanjian menguntungkan penjajah"
+          }
+        }
+      }
+    },
+    {
+      "id": "belanda",
+      "name": "Kolonial Belanda",
+      "period": "1800 – 1942",
+      "color": "#C2710C",
+      "summary": "Setelah mengambil alih aset VOC yang bangkrut, Pemerintah Kolonial Hindia Belanda menerapkan eksploitasi yang lebih sistematis. Cultuurstelsel (Tanam Paksa) menyumbang 832 juta gulden ke kas Belanda — dibayar dengan kelaparan massal rakyat Jawa. Era ini juga melahirkan benih kebangkitan nasional.",
+      "impacts": {
+        "ekonomi": {
+          "title": "Dampak Ekonomi",
+          "content": "Pemerintah Kolonial Hindia Belanda memperkenalkan Cultuurstelsel (Tanam Paksa) yang diberlakukan Gubernur Jenderal Johannes van den Bosch mulai 1830. Sistem ini mewajibkan setiap desa menyerahkan seperlima (20%) lahan pertaniannya untuk ditanami tanaman ekspor yang ditentukan pemerintah — kopi, teh, tebu, nila, tembakau. Sebagai alternatif, petani bisa mengganti dengan kerja paksa 66 hari per tahun. Jika panen gagal, petani tetap wajib membayar. Sistem ini menghasilkan keuntungan luar biasa bagi Belanda: dalam periode 1831-1877, Hindia Belanda menyumbang 832 juta gulden ke kas Belanda — cukup untuk melunasi utang negara, membangun jaringan kereta api di Belanda, dan membiayai berbagai proyek infrastruktur. Sementara itu, rakyat Jawa menderita kelaparan massal. Bencana kelaparan terburuk terjadi di Cirebon (1843), Demak dan Grobogan (1849-1850), menewaskan ratusan ribu orang. Undang-Undang Agraria 1870 (Agrarische Wet) kemudian menyatakan seluruh tanah yang tidak bisa dibuktikan kepemilikannya adalah milik negara — merampas tanah adat dan memberikannya kepada perusahaan swasta Eropa.",
+          "key_points": [
+            "Cultuurstelsel (Tanam Paksa) 1830 — wajib tanam 20% lahan untuk ekspor",
+            "832 juta gulden profit dikirim ke Belanda (1831-1877)",
+            "Kelaparan massal di Jawa — ratusan ribu korban jiwa",
+            "Agrarische Wet 1870 — perampasan tanah adat secara legal",
+            "Sistem perkebunan besar (onderneming) di Sumatera dengan Poenale Sanctie"
+          ],
+          "stats": [
+            { "value": "832", "unit": "juta gulden", "label": "Profit yang dikirim ke Belanda (1831-1877)" },
+            { "value": "20%", "unit": "lahan wajib", "label": "Proporsi tanah yang wajib ditanami ekspor" }
+          ],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80",
+            "alt": "Hamparan lahan pertanian hijau subur — menggambarkan perkebunan-perkebunan yang dieksploitasi lewat sistem Tanam Paksa Belanda",
+            "caption": "Tanah-tanah subur Jawa dipaksa ditanami kopi, tebu, dan teh demi kas Belanda — sementara rakyat kelaparan"
+          }
+        },
+        "sosial": {
+          "title": "Dampak Sosial",
+          "content": "Era Kolonial Belanda menciptakan sistem sosial yang sangat terstratifikasi berdasarkan ras: penduduk dibagi menjadi tiga golongan hukum — Europeesche (Eropa), Vreemde Oosterlingen (Timur Asing: Cina, Arab, India), dan Inlanders (Pribumi). Setiap golongan diperlakukan berbeda di hadapan hukum dengan hak yang tidak setara. Kerja paksa rodi dan kontrak perbudakan menjadi alat eksploitasi utama. Di perkebunan Sumatera Timur, ribuan buruh dari Jawa bekerja dengan kontrak yang menyerupai perbudakan. Poenale Sanctie memungkinkan pengusaha perkebunan menghukum fisik buruh yang mencoba kabur. Namun, ironi sejarah muncul: gerakan Politik Etis (Ethische Politiek) yang diusulkan Conrad van Deventer pada 1899 memaksa Belanda membangun sistem irigasi, pendidikan, dan transmigrasi. Kebijakan ini tidak sengaja menciptakan kelas terdidik Indonesia yang kemudian menjadi pejuang kemerdekaan — orang-orang seperti Soekarno, Hatta, Syahrir, dan Ki Hajar Dewantara yang membalikkan ilmu Barat untuk melawan penjajah.",
+          "key_points": [
+            "Tiga strata hukum (Eropa, Timur Asing, Pribumi) yang sangat diskriminatif",
+            "Poenale Sanctie di perkebunan Sumatera — hukuman fisik bagi buruh yang kabur",
+            "Politik Etis (1899) — kebijakan yang tidak sengaja melahirkan pejuang kemerdekaan",
+            "Lahirnya kelas terdidik Indonesia berkat akses pendidikan terbatas",
+            "Kebangkitan organisasi pergerakan: Budi Utomo (1908), Sarekat Islam (1912), PNI (1927)"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=700&q=80",
+            "alt": "Pekerja di ladang pertanian — representasi buruh dan petani yang bekerja paksa di bawah sistem kolonial Belanda",
+            "caption": "Jutaan petani Jawa terjebak dalam sistem rodi dan kerja paksa — membayar kejayaan Belanda dengan keringat dan nyawa"
+          }
+        },
+        "budaya": {
+          "title": "Dampak Budaya",
+          "content": "Era Kolonial Belanda membawa percampuran budaya yang kompleks — proses yang disebut para sejarawan sebagai 'kolonialisme budaya.' Bahasa Belanda menjadi bahasa resmi pemerintahan dan pendidikan tinggi. Namun untuk menjangkau rakyat luas, penjajah menggunakan bahasa Melayu sebagai lingua franca — keputusan yang tidak sengaja menanamkan benih Bahasa Indonesia sebagai bahasa persatuan. Ironisnya, alat komunikasi yang dipilih penjajah untuk memudahkan administrasi justru menjadi senjata persatuan melawan mereka. Arsitektur kolonial meninggalkan jejak yang masih terlihat hingga hari ini. Gedung-gedung bergaya Indies — perpaduan arsitektur Eropa dengan adaptasi iklim tropis — tersebar di kota-kota besar Indonesia: dari Batavia, Bandung, Semarang, Surabaya, hingga Medan. Sistem pendidikan Barat yang diperkenalkan, meski diskriminatif dan terbatas, memperkenalkan nilai-nilai Pencerahan Eropa yang justru menjadi senjata intelektual generasi pergerakan nasional. Sumpah Pemuda 1928 mengkristalisasi identitas nasional Indonesia.",
+          "key_points": [
+            "Bahasa Melayu sebagai lingua franca kolonial yang menjadi benih Bahasa Indonesia",
+            "Arsitektur Indies yang tersebar di kota-kota besar Indonesia",
+            "Nilai-nilai Pencerahan Barat yang berbalik menjadi dasar perjuangan kemerdekaan",
+            "Surat kabar berbahasa Melayu/Belanda sebagai ruang publik diskursus politik",
+            "Sumpah Pemuda 1928 — kristalisasi identitas nasional"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1549888834-3ec93abae044?auto=format&fit=crop&w=700&q=80",
+            "alt": "Bangunan bergaya Indies kolonial — arsitektur peninggalan era Belanda yang masih berdiri di kota-kota besar Indonesia",
+            "caption": "Gedung-gedung Indies tersebar dari Bandung hingga Medan — warisan arsitektur yang memisahkan antara penguasa dan yang dikuasai"
+          }
+        },
+        "politik": {
+          "title": "Dampak Politik",
+          "content": "Era Kolonial Belanda adalah era perlawanan yang panjang dan sengit. Perang Diponegoro (1825-1830) menguras keuangan Belanda sebesar 20 juta gulden. Perang Aceh (1873-1904) berlangsung lebih dari tiga dekade dengan korban di kedua pihak. Sistem pemerintahan kolonial sangat sentralistis. Gubernur Jenderal di Batavia memegang kekuasaan hampir absolut. Di bawahnya, sistem Dual Government menggunakan pejabat Belanda di tingkat atas dan pejabat pribumi (Bupati, Regent) di tingkat bawah — memanfaatkan struktur feodal lokal untuk kepentingan kolonial. Volksraad (Dewan Rakyat) dibentuk 1918 sebagai lembaga legislatif sangat terbatas yang didominasi orang Eropa. Meski begitu, Volksraad menjadi arena politik penting bagi tokoh-tokoh nasionalis. Pemerintah kolonial merespons kebangkitan nasionalisme dengan represi — pengasingan pemimpin nasionalis ke Boven Digoel (Papua) — yang justru memperkuat tekad perjuangan kemerdekaan.",
+          "key_points": [
+            "Perang Diponegoro (1825-1830) — perang paling berdarah di Jawa",
+            "Perang Aceh (1873-1904) — perlawanan terpanjang melawan Belanda",
+            "Volksraad (1918) — parlemen terbatas yang menjadi arena nasionalisme",
+            "Pengasingan pemimpin nasionalis ke Boven Digoel Papua",
+            "Perumusan cita-cita kemerdekaan dalam manifesto dan pidato Soekarno"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1591370874773-6702e8f12fd8?auto=format&fit=crop&w=700&q=80",
+            "alt": "Massa rakyat berkumpul — menggambarkan pergerakan nasional dan perlawanan rakyat Indonesia melawan kolonialisme Belanda",
+            "caption": "Kebangkitan nasionalisme Indonesia — dari Budi Utomo (1908) hingga Sumpah Pemuda (1928), rakyat bersatu melawan penjajahan"
+          }
+        }
+      }
+    },
+    {
+      "id": "jepang",
+      "name": "Pendudukan Jepang",
+      "period": "1942 – 1945",
+      "color": "#B91C1C",
+      "summary": "Dalam waktu hanya tiga setengah tahun, Jepang meninggalkan bekas yang sangat dalam. Sistem romusha (kerja paksa) menyengsarakan jutaan rakyat, jugun ianfu mencoreng kemanusiaan, namun paradoksnya — pendudukan Jepang justru mempercepat kemerdekaan Indonesia pada 17 Agustus 1945.",
+      "impacts": {
+        "ekonomi": {
+          "title": "Dampak Ekonomi",
+          "content": "Pendudukan Jepang (Maret 1942 - Agustus 1945) membawa malapetaka ekonomi yang belum pernah terjadi sebelumnya. Jepang mengonversi seluruh ekonomi Hindia Belanda menjadi ekonomi perang. Perkebunan yang sebelumnya menghasilkan ekspor komoditas dialihkan untuk memproduksi bahan strategis perang: karet, minyak, besi, dan bahan pangan untuk tentara Jepang. Produksi pangan lokal turun drastis sementara Jepang mengambil alih lumbung-lumbung beras. Sistem romusha — kerja paksa — merupakan instrumen ekonomi perang yang paling brutal. Jutaan pria Indonesia direkrut paksa atau dibujuk dengan janji palsu untuk bekerja membangun jalan, jembatan, lapangan udara, dan benteng militer. Kondisi kerja sangat buruk: kekurangan makanan, wabah penyakit, dan kerja keras di iklim ekstrem. Inflasi merajalela akibat Jepang mencetak uang kertas 'invasi' dalam jumlah besar tanpa cadangan riil. Harga barang pokok melonjak ratusan kali lipat, kelaparan meluas terutama di Jawa.",
+          "key_points": [
+            "Seluruh ekonomi dikonversi untuk kepentingan mesin perang Jepang",
+            "Sistem romusha — kerja paksa jutaan orang di proyek militer Jepang",
+            "Hiperinflasi akibat pencetakan uang kertas tanpa cadangan",
+            "Eksploitasi sumber daya alam secara masif dan habis-habisan",
+            "Kelaparan massal meluas di berbagai wilayah, terutama Jawa"
+          ],
+          "stats": [
+            { "value": "4 juta", "unit": "jiwa", "label": "Perkiraan korban kelaparan & kerja paksa" },
+            { "value": "3,5", "unit": "tahun", "label": "Durasi pendudukan — singkat namun paling menyengsarakan" }
+          ],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=80",
+            "alt": "Rel kereta api dan infrastruktur yang dibangun dengan kerja paksa — gambaran proyek-proyek militer Jepang menggunakan romusha",
+            "caption": "Jutaan romusha dipaksa membangun infrastruktur militer Jepang — jalan, jembatan, dan rel kereta dalam kondisi kerja yang mematikan"
+          }
+        },
+        "sosial": {
+          "title": "Dampak Sosial",
+          "content": "Pendudukan Jepang mengubah tatanan sosial secara dramatis. Belanda — yang selama 350 tahun mendominasi — tiba-tiba dijatuhkan dan diinternir dalam kamp tawanan perang. Bagi rakyat Indonesia, momen ini memiliki makna psikologis mendalam: 'orang kulit putih pun bisa dikalahkan.' Stratifikasi sosial berubah total — Jepang menggantikan Belanda di puncak hierarki, sementara orang Indonesia yang mau bekerja sama mendapat posisi dalam administrasi. Kejahatan perang Jepang yang paling memalukan adalah sistem jugun ianfu — perempuan yang dipaksa menjadi 'wanita penghibur' bagi tentara Jepang. Ribuan perempuan Indonesia, banyak yang masih remaja, menjadi korban sistem ini. Trauma yang ditinggalkan sangat dalam dan selama puluhan tahun tidak banyak dibicarakan secara terbuka. Di sisi lain, Jepang mendidik dan mempersenjatai pemuda Indonesia dalam organisasi seperti Seinendan, Keibodan, dan PETA (Pembela Tanah Air) — yang kelak menjadi tulang punggung TNI.",
+          "key_points": [
+            "Internir orang Belanda — hancurnya mitos supremasi kulit putih",
+            "Sistem jugun ianfu — ribuan perempuan dipaksa jadi wanita penghibur",
+            "Pembentukan PETA (Pembela Tanah Air) — cikal bakal TNI",
+            "Diskriminasi terhadap orang Cina di Indonesia",
+            "Penderitaan rakyat sipil akibat pengambilan paksa pangan dan harta benda"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80",
+            "alt": "Kerumunan orang di jalan — menggambarkan kehidupan rakyat sipil di bawah pendudukan militer Jepang",
+            "caption": "Rakyat Indonesia menghadapi pendudukan militer Jepang — tatanan sosial yang berubah total dalam waktu singkat"
+          }
+        },
+        "budaya": {
+          "title": "Dampak Budaya",
+          "content": "Dalam waktu singkat tiga setengah tahun, Jepang berusaha menghapus seluruh pengaruh budaya Barat dari Nusantara dan menggantinya dengan budaya Asia di bawah kepemimpinan Jepang. Bahasa Belanda dilarang di ruang publik. Nama-nama jalan dan tempat yang berbau Belanda diganti dengan nama Jepang atau nama lokal. Batavia diubah menjadi Jakarta. Radio, surat kabar, dan media komunikasi dikuasai sepenuhnya oleh propaganda Jepang di bawah semboyan 'Asia untuk bangsa Asia' dan 'Lingkungan Kemakmuran Bersama Asia Timur Raya.' Bahasa Melayu/Indonesia dipromosikan aktif karena Jepang tidak ingin menggunakan bahasa Belanda dan tidak semua orang bisa berbahasa Jepang. Ironi sejarah: pendudukan Jepang secara tidak sengaja mempercepat pembentukan identitas nasional Indonesia. Seni dan budaya digunakan sebagai alat propaganda, tetapi seniman-seniman seperti Affandi juga menggunakannya diam-diam untuk mengekspresikan semangat perlawanan.",
+          "key_points": [
+            "Larangan bahasa Belanda di ruang publik — nama kota pun diganti",
+            "Batavia berganti nama menjadi Jakarta",
+            "Promosi aktif bahasa Indonesia oleh Jepang — mempercepat persatuan",
+            "Propaganda 'Asia untuk Asia' melalui media massa yang dikuasai",
+            "Seni sebagai media propaganda sekaligus perlawanan diam-diam"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=700&q=80",
+            "alt": "Arsitektur dan budaya Jepang — simbol upaya Jepang menggantikan pengaruh Barat dengan budaya Asia Timur",
+            "caption": "Budaya Jepang dipaksakan menggantikan Barat — namun yang bertahan justru identitas Indonesia yang semakin menguat"
+          }
+        },
+        "politik": {
+          "title": "Dampak Politik",
+          "content": "Secara paradoks, era pendudukan Jepang — meski penuh penderitaan — mempercepat proses kemerdekaan Indonesia. Jepang memerlukan dukungan rakyat Indonesia dan memberikan ruang bagi nasionalisme dalam batas terkendali. Mereka memperbolehkan penggunaan bahasa Indonesia, bendera merah putih, dan lagu Indonesia Raya dalam konteks tertentu. Pemimpin nasionalis seperti Soekarno dan Hatta direkrut untuk bekerja sama, diberi platform menjangkau massa — yang kemudian digunakan untuk mempersiapkan kemerdekaan. Pada 1 Maret 1945, Jepang membentuk BPUPKI (Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia). Meski dibentuk dengan kalkulasi politik Jepang, BPUPKI menjadi forum di mana dasar-dasar negara Indonesia (Pancasila) dirumuskan dan UUD 1945 dipersiapkan. Setelah bom atom menghancurkan Hiroshima (6 Agustus) dan Nagasaki (9 Agustus 1945), desakan para pemuda mendorong Soekarno dan Hatta untuk segera memproklamasikan kemerdekaan. Pada 17 Agustus 1945, Proklamasi dibacakan — mengakhiri era penjajahan yang berlangsung lebih dari empat abad.",
+          "key_points": [
+            "BPUPKI (1 Maret 1945) — forum perumusan dasar-dasar negara Indonesia",
+            "Perumusan Pancasila dan UUD 1945 oleh para founding fathers",
+            "PETA sebagai cikal bakal Tentara Nasional Indonesia",
+            "Paradoks: penderitaan sekaligus percepatan kemerdekaan",
+            "Proklamasi 17 Agustus 1945 — mengakhiri lebih dari 400 tahun penjajahan"
+          ],
+          "stats": [],
+          "image": {
+            "url": "https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=700&q=80",
+            "alt": "Bendera merah putih berkibar — simbol kemerdekaan Indonesia yang diproklamasikan 17 Agustus 1945",
+            "caption": "17 Agustus 1945 — Proklamasi Kemerdekaan Indonesia mengakhiri lebih dari empat abad penjajahan"
+          }
+        }
+      }
+    }
+  ],
+
+  "regional_impacts": [
+    {
+      "id": "sumatera",
+      "name": "Sumatera",
+      "primary_era": "Kolonial Belanda",
+      "impacts": [
+        "Perang Aceh (1873-1904) berlangsung lebih dari 30 tahun — perang termahal dan terpanjang yang pernah dilancarkan Belanda",
+        "Perkebunan tembakau Deli di Sumatera Timur menggunakan Poenale Sanctie — buruh kontrak yang diperlakukan seperti budak",
+        "Eksploitasi minyak bumi oleh Royal Dutch Shell di Palembang dan Sumatera Selatan",
+        "Sistem tanah partikelir di pantai timur Sumatera merampas tanah adat masyarakat lokal",
+        "Perang Padri (1821-1837) di Sumatera Barat mempertemukan kepentingan Belanda dalam konflik kaum Adat vs kaum Padri"
+      ]
+    },
+    {
+      "id": "jawa",
+      "name": "Jawa",
+      "primary_era": "Kolonial Belanda",
+      "impacts": [
+        "Pusat penerapan Cultuurstelsel (Tanam Paksa) yang menyebabkan kelaparan massal di Cirebon, Demak, dan Grobogan",
+        "Perang Diponegoro (1825-1830) — perang paling berdarah di Jawa, menelan korban 200.000 jiwa",
+        "Pembangunan Jalan Raya Pos (Anyer-Panarukan, 1.000 km) oleh kerja rodi di bawah Daendels",
+        "Lahirnya gerakan nasional: Budi Utomo (1908), Sarekat Islam (1912), PNI (1927), Sumpah Pemuda (1928)",
+        "Pusat pemerintahan kolonial di Batavia dengan jaringan birokrasi yang mengeksploitasi seluruh Nusantara"
+      ]
+    },
+    {
+      "id": "kalimantan",
+      "name": "Kalimantan",
+      "primary_era": "Kolonial Belanda",
+      "impacts": [
+        "Sultan-sultan Kalimantan dipaksa menandatangani perjanjian yang menyerahkan kedaulatan kepada Belanda secara bertahap",
+        "Perang Banjar (1859-1905) — perlawanan panjang Kesultanan Banjar melawan penjajahan Belanda",
+        "Eksplorasi dan eksploitasi pertambangan batu bara di Pengaron dan minyak bumi di Tarakan dan Balikpapan",
+        "Hutan Kalimantan dieksploitasi untuk kayu dan hasil hutan lainnya tanpa kompensasi memadai",
+        "Kontrak-kontrak panjang yang menyerahkan sumber daya alam kepada perusahaan Belanda"
+      ]
+    },
+    {
+      "id": "sulawesi",
+      "name": "Sulawesi",
+      "primary_era": "VOC",
+      "impacts": [
+        "Perang Makassar (1666-1669) menghancurkan kekuatan maritim terbesar Nusantara timur — Kerajaan Gowa-Tallo",
+        "Perjanjian Bongaya (1667) memaksa Sulawesi Selatan tunduk dan kehilangan kedaulatan kepada VOC",
+        "Benteng Rotterdam (Fort Rotterdam) di Makassar dibangun sebagai simbol dominasi asing selama berabad-abad",
+        "Perlawanan sengit Kerajaan Bone berlangsung hingga awal abad ke-20",
+        "Perdagangan kopra dan rempah didominasi oleh jaringan Belanda, meminggirkan pedagang Bugis-Makassar"
+      ]
+    },
+    {
+      "id": "bali-nt",
+      "name": "Bali & Nusa Tenggara",
+      "primary_era": "Kolonial Belanda",
+      "impacts": [
+        "Perang Puputan (1906 di Badung, 1908 di Klungkung) — ritual perang habis-habisan di mana rakyat Bali memilih gugur terhormat daripada menyerah",
+        "Perdagangan budak dari Bali dan Nusa Tenggara ke Batavia berlangsung selama era VOC",
+        "Perdagangan kayu cendana (sandalwood) dari Nusa Tenggara dieksploitasi VOC kemudian Belanda",
+        "Perang Lombok (1894) yang brutal menundukkan Kerajaan Lombok — ribuan rakyat tewas",
+        "Misi Kristen di Flores, Timor, dan pulau lainnya mengubah lanskap keagamaan setempat"
+      ]
+    },
+    {
+      "id": "maluku",
+      "name": "Maluku",
+      "primary_era": "VOC",
+      "impacts": [
+        "Genosida di Kepulauan Banda (1621) — hampir seluruh penduduk dibunuh atau diperbudak demi monopoli pala oleh VOC",
+        "Monopoli perdagangan cengkeh dan pala selama berabad-abad oleh Portugis kemudian VOC",
+        "Hongi Tochten — armada patroli VOC yang memusnahkan pohon rempah 'ilegal' dan menghancurkan penghidupan rakyat",
+        "Pattimura (Thomas Matulessy) memimpin perlawanan besar terhadap Belanda di Maluku pada 1817",
+        "Pembatasan produksi dan pemasaran rempah selama berabad-abad mengerdilkan perekonomian Maluku"
+      ]
+    },
+    {
+      "id": "papua",
+      "name": "Papua",
+      "primary_era": "Kolonial Belanda",
+      "impacts": [
+        "Kolonisasi Papua relatif terlambat — Belanda baru aktif di wilayah ini pada akhir abad ke-19",
+        "Papua menjadi tempat pembuangan (koloni pembuangan Boven Digoel) bagi para aktivis nasionalis Indonesia",
+        "Misionaris Kristen (Zending) mendirikan sekolah dan rumah sakit — menjadi satu-satunya akses pendidikan dan kesehatan bagi masyarakat Papua",
+        "Ekspedisi ilmiah Belanda memetakan wilayah Papua sambil mengklaim kedaulatannya",
+        "Dampak kolonisasi di Papua relatif lebih terbatas dibanding Jawa atau Maluku, namun meninggalkan bekas yang mendalam pada identitas lokal"
+      ]
+    }
+  ],
+
+  "legacy": {
+    "title": "Warisan yang Masih Terasa",
+    "modern_impacts": [
+      {
+        "type": "negative",
+        "title": "Ketimpangan Ekonomi Struktural",
+        "description": "Pola eksploitasi sumber daya alam yang berlangsung lebih dari 400 tahun meninggalkan struktur ekonomi yang tidak merata. Wilayah-wilayah kaya sumber daya alam sering kali tetap miskin karena sistem distribusi yang tidak adil — warisan langsung dari sistem eksploitasi kolonial. Ketimpangan antara daerah dan pusat mencerminkan pola yang terbentuk di era penjajahan."
+      },
+      {
+        "type": "negative",
+        "title": "Trauma Kolektif yang Tak Tersuarakan",
+        "description": "Generasi yang mengalami penjajahan langsung mewarisi trauma yang sering kali tidak pernah diproses. Stigma terhadap kelompok-kelompok tertentu, ketidakpercayaan terhadap otoritas, dan luka-luka sejarah yang belum sepenuhnya diselesaikan masih memengaruhi dinamika sosial-politik Indonesia."
+      },
+      {
+        "type": "neutral",
+        "title": "Sistem Birokrasi Warisan Kolonial",
+        "description": "Struktur birokrasi Indonesia modern banyak mewarisi sistem administrasi kolonial Belanda — dari pembagian wilayah (provinsi, kabupaten, kecamatan), sistem kepegawaian negara, hingga budaya birokrasi yang hierarkis. Bahkan istilah-istilah seperti 'bupati' dan berbagai protokol pemerintahan masih mencerminkan warisan ini."
+      },
+      {
+        "type": "neutral",
+        "title": "Kekayaan Bahasa — Ribuan Kata Serapan",
+        "description": "Lebih dari 3.000 kata dalam Bahasa Indonesia berasal dari bahasa Belanda, Portugis, dan Jepang. Kata-kata seperti 'polisi' (politie), 'gratis' (gratis), 'kantor' (kantoor), 'bangku' (bank) dari Belanda; 'meja', 'jendela', 'gereja', 'bendera' dari Portugis; 'tahu' dan berbagai kata kuliner dari Jepang."
+      },
+      {
+        "type": "neutral",
+        "title": "Infrastruktur yang Masih Berfungsi",
+        "description": "Ironisnya, beberapa infrastruktur yang dibangun dengan kerja paksa di era kolonial masih berfungsi hingga hari ini: jaringan kereta api di Jawa, sistem irigasi pertanian, beberapa pelabuhan utama, dan jaringan jalan. Keberadaannya adalah pengingat yang kompleks tentang penderitaan yang menjadi harga pembangunannya."
+      },
+      {
+        "type": "positive",
+        "title": "Identitas Nasional yang Kuat",
+        "description": "Pengalaman penjajahan yang panjang justru menjadi perekat persatuan nasional. Penderitaan bersama melahirkan kesadaran 'kita adalah satu bangsa.' Sumpah Pemuda 1928, perjuangan kemerdekaan, dan Proklamasi 1945 menjadi narasi fondasi yang hingga kini memperkuat rasa kebangsaan Indonesia."
+      }
+    ],
+    "closing_message": "Sejarah bukan sekadar catatan masa lalu — ia adalah cermin yang memantulkan siapa kita hari ini dan petunjuk tentang ke mana kita akan pergi. Empat abad penjajahan meninggalkan luka, tetapi juga ketangguhan. Memahami sejarah penjajahan bukan untuk terjebak dalam kepahitan atau dendam, melainkan untuk menghargai setiap jengkal kemerdekaan yang kita miliki — dan untuk memastikan bahwa generasi mendatang tidak mengulang kesalahan yang sama."
+  },
+
+  "references": [
+    {
+      "author": "Ricklefs, M.C.",
+      "title": "A History of Modern Indonesia Since c. 1200",
+      "year": "2008",
+      "publisher": "Palgrave Macmillan",
+      "url": null
+    },
+    {
+      "author": "Vlekke, Bernard H.M.",
+      "title": "Nusantara: A History of Indonesia",
+      "year": "1943",
+      "publisher": "W. van Hoeve",
+      "url": null
+    },
+    {
+      "author": "Kartodirdjo, Sartono",
+      "title": "Pengantar Sejarah Indonesia Baru: Sejarah Pergerakan Nasional",
+      "year": "1992",
+      "publisher": "Gramedia Pustaka Utama",
+      "url": null
+    },
+    {
+      "author": "Lombard, Denys",
+      "title": "Nusa Jawa: Silang Budaya (3 Jilid)",
+      "year": "2005",
+      "publisher": "Gramedia Pustaka Utama",
+      "url": null
+    },
+    {
+      "author": "Reid, Anthony",
+      "title": "Southeast Asia in the Age of Commerce 1450-1680",
+      "year": "1993",
+      "publisher": "Yale University Press",
+      "url": null
+    },
+    {
+      "author": "Furnivall, J.S.",
+      "title": "Netherlands India: A Study of Plural Economy",
+      "year": "1939",
+      "publisher": "Cambridge University Press",
+      "url": null
+    },
+    {
+      "author": "Kemendikbud RI",
+      "title": "Sejarah Indonesia Kelas X–XII (Kurikulum Merdeka)",
+      "year": "2021",
+      "publisher": "Pusat Kurikulum dan Perbukuan",
+      "url": null
+    }
+  ]
+}

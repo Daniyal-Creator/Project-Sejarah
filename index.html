@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jejak Zaman — Timeline interaktif dampak penjajahan terhadap Indonesia. Jelajahi empat era: Portugis, VOC, Kolonial Belanda, dan Pendudukan Jepang." />
+  <meta name="theme-color" content="#0A0A0A" />
+  <title>Jejak Zaman — Timeline Dampak Penjajahan terhadap Indonesia</title>
+
+  <!-- Preconnect Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- AOS CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Project CSS -->
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+
+  <!-- Skip to content (accessibility) -->
+  <a href="#main-content" class="skip-link">Lompat ke konten utama</a>
+
+  <!-- Progress Bar -->
+  <div id="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progress membaca halaman"></div>
+
+  <!-- Side Navigation (dots) -->
+  <nav id="side-nav" aria-label="Navigasi section">
+    <div class="side-nav-item" data-section="hero">
+      <span class="side-nav-label">Awal</span>
+      <button class="side-nav-dot" aria-label="Pergi ke section Hero" tabindex="0"></button>
+    </div>
+    <div class="side-nav-item" data-section="introduction">
+      <span class="side-nav-label">Pengantar</span>
+      <button class="side-nav-dot" aria-label="Pergi ke Pengantar" tabindex="0"></button>
+    </div>
+    <div class="side-nav-item" data-section="timeline">
+      <span class="side-nav-label">Timeline</span>
+      <button class="side-nav-dot" aria-label="Pergi ke Timeline" tabindex="0"></button>
+    </div>
+    <div class="side-nav-item" data-section="map-section">
+      <span class="side-nav-label">Peta</span>
+      <button class="side-nav-dot" aria-label="Pergi ke Peta Dampak" tabindex="0"></button>
+    </div>
+    <div class="side-nav-item" data-section="legacy">
+      <span class="side-nav-label">Warisan</span>
+      <button class="side-nav-dot" aria-label="Pergi ke Warisan" tabindex="0"></button>
+    </div>
+    <div class="side-nav-item" data-section="references">
+      <span class="side-nav-label">Referensi</span>
+      <button class="side-nav-dot" aria-label="Pergi ke Referensi" tabindex="0"></button>
+    </div>
+  </nav>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Kembali ke bagian atas halaman">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M8 13V3M3 8l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- ====================================================
+         HERO SECTION
+         ==================================================== -->
+    <section id="hero" aria-labelledby="hero-title">
+
+      <div class="hero-bg">
+        <!-- Subtle grain texture -->
+        <div class="hero-grain" aria-hidden="true"></div>
+        <!-- Vignette -->
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <!-- Indonesia silhouette background -->
+        <div class="hero-map-bg" aria-hidden="true">
+          <svg viewBox="0 0 1000 420" xmlns="http://www.w3.org/2000/svg">
+            <!-- Simplified Indonesia silhouette for bg decoration -->
+            <!-- Sumatra -->
+            <path d="M 42,175 L 68,108 L 100,72 L 138,60 L 175,72 L 205,98 L 228,130 L 235,165 L 226,200 L 200,225 L 170,242 L 138,250 L 108,245 L 78,225 L 54,195 Z" fill="white"/>
+            <!-- Jawa -->
+            <path d="M 148,292 L 200,278 L 268,272 L 338,270 L 392,276 L 422,288 L 418,308 L 382,318 L 315,322 L 250,320 L 184,316 L 148,306 Z" fill="white"/>
+            <!-- Kalimantan -->
+            <path d="M 295,98 L 358,80 L 422,78 L 478,94 L 512,118 L 528,155 L 522,195 L 508,232 L 478,260 L 442,274 L 400,280 L 364,272 L 334,255 L 312,222 L 298,188 L 290,148 Z" fill="white"/>
+            <!-- Sulawesi (simplified K-shape) -->
+            <path d="M 574,98 L 600,86 L 618,96 L 618,128 L 608,158 M 608,158 L 628,183 L 648,208 L 652,232 L 636,246 L 618,236 L 605,216 M 608,158 L 592,176 L 576,196 L 558,208 L 548,230 L 558,248 L 576,252 L 590,240 L 604,218 M 590,240 C 590,240 568,215 574,192 L 578,168 L 560,152 L 548,125 L 554,105 L 574,98" fill="none" stroke="white" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Bali & NTT -->
+            <path d="M 434,300 L 460,292 L 480,297 L 481,312 L 458,320 L 434,314 Z" fill="white"/>
+            <path d="M 486,294 L 522,287 L 550,290 L 560,302 L 542,312 L 508,312 L 486,306 Z" fill="white"/>
+            <path d="M 564,297 L 596,292 L 614,300 L 610,312 L 580,316 L 562,310 Z" fill="white"/>
+            <!-- Maluku (small islands) -->
+            <path d="M 685,120 L 700,112 L 713,120 L 710,137 L 694,142 L 682,133 Z" fill="white"/>
+            <path d="M 698,152 L 714,145 L 726,154 L 723,170 L 707,175 L 695,167 Z" fill="white"/>
+            <path d="M 716,182 L 730,175 L 742,184 L 738,200 L 722,205 L 712,197 Z" fill="white"/>
+            <path d="M 740,118 L 757,110 L 769,120 L 765,138 L 748,143 L 737,133 Z" fill="white"/>
+            <path d="M 756,150 L 775,143 L 788,153 L 784,172 L 766,177 L 753,167 Z" fill="white"/>
+            <!-- Papua -->
+            <path d="M 795,103 L 848,86 L 900,82 L 942,94 L 970,115 L 977,146 L 972,182 L 957,218 L 930,250 L 898,270 L 860,280 L 820,274 L 790,252 L 778,218 L 775,182 L 780,145 Z" fill="white"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <span class="hero-eyebrow animate-hero-1">Tugas Sejarah — SMK Wikrama</span>
+
+        <h1 class="hero-title display-title animate-hero-2" id="hero-title">
+          Jejak Zaman
+          <span>Timeline Penjajahan</span>
+        </h1>
+
+        <p class="hero-subtitle animate-hero-3">
+          Empat era penjajahan. Empat abad luka dan ketangguhan.
+          Sebuah perjalanan melalui sejarah yang membentuk Indonesia.
+        </p>
+
+        <div class="hero-era-pills animate-hero-4" aria-label="Era penjajahan yang dibahas">
+          <span class="era-pill portugis">1511 Portugis</span>
+          <span class="era-pill voc">1602 VOC</span>
+          <span class="era-pill belanda">1800 Belanda</span>
+          <span class="era-pill jepang">1942 Jepang</span>
+        </div>
+
+        <a href="#introduction" class="hero-cta animate-hero-5" aria-label="Mulai perjalanan ke pengantar">
+          Mulai Perjalanan
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M7 1v12M1 7l6 6 6-6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="hero-scroll-indicator animate-hero-scroll" aria-hidden="true">
+        <div class="scroll-line"></div>
+        <span class="scroll-text">Scroll</span>
+      </div>
+
+    </section>
+
+    <!-- ====================================================
+         INTRODUCTION SECTION
+         ==================================================== -->
+    <section id="introduction" aria-labelledby="intro-title">
+      <div class="container">
+
+        <span class="section-label" data-aos="fade-up">Konteks Sejarah</span>
+        <div class="intro-grid">
+
+          <div>
+            <h2 class="section-title" id="intro-title" data-aos="fade-up" data-aos-delay="60">
+              <!-- Diisi oleh JS -->
+              Nusantara Sebelum Penjajahan
+            </h2>
+            <p class="intro-text" id="intro-content" data-aos="fade-up" data-aos-delay="120">
+              <!-- Diisi oleh JS -->
+            </p>
+          </div>
+
+          <div id="intro-highlights" data-aos="fade-up" data-aos-delay="180">
+            <!-- Diisi oleh JS -->
+          </div>
+
+        </div>
+
+        <!-- Era Overview Cards -->
+        <div class="era-overview" data-aos="fade-up">
+          <p class="era-overview-title">Empat Era Penjajahan</p>
+          <div class="era-overview-grid" id="era-overview-cards">
+            <!-- Diisi oleh JS -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+         TIMELINE SECTION
+         ==================================================== -->
+    <section id="timeline" aria-labelledby="timeline-title">
+      <div class="container">
+
+        <span class="section-label" data-aos="fade-up">Perjalanan Kronologis</span>
+        <h2 class="section-title" id="timeline-title" data-aos="fade-up" data-aos-delay="60">
+          Timeline Dampak Penjajahan
+        </h2>
+
+        <div class="timeline-wrapper" data-aos="fade-up" data-aos-delay="120">
+          <!-- Timeline vertical spine -->
+          <div class="timeline-spine" aria-hidden="true">
+            <div class="timeline-spine-fill"></div>
+          </div>
+
+          <!-- Era sections diisi oleh JS -->
+          <div id="timeline-container" role="feed" aria-label="Timeline era penjajahan Indonesia">
+            <!-- Rendered by timeline.js -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+         MAP SECTION
+         ==================================================== -->
+    <section id="map-section" aria-labelledby="map-title">
+      <div class="container">
+
+        <span class="section-label" data-aos="fade-up">Visualisasi Geografis</span>
+        <h2 class="section-title" id="map-title" data-aos="fade-up" data-aos-delay="60">
+          Peta Dampak Penjajahan
+        </h2>
+        <p class="text-secondary" style="margin-bottom: 48px; font-size: 0.9rem;" data-aos="fade-up" data-aos-delay="120">
+          Klik setiap wilayah untuk melihat dampak penjajahan yang terjadi di daerah tersebut.
+        </p>
+
+        <div class="map-wrapper">
+
+          <div class="map-container">
+            <!-- Interactive SVG Map of Indonesia -->
+            <svg
+              id="interactive-map"
+              viewBox="0 0 1000 420"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Peta interaktif dampak penjajahan di Indonesia — klik wilayah untuk detail"
+            >
+              <!-- Sumatra -->
+              <g id="map-sumatera" data-region="sumatera">
+                <path d="M 42,175 L 68,108 L 100,72 L 138,60 L 175,72 L 205,98 L 228,130 L 235,165 L 226,200 L 200,225 L 170,242 L 138,250 L 108,245 L 78,225 L 54,195 Z"/>
+                <text x="145" y="158" class="map-label" text-anchor="middle" font-size="9" fill="rgba(240,235,225,0.45)" font-family="Inter, sans-serif" font-weight="500" letter-spacing="1" pointer-events="none">SUMATERA</text>
+              </g>
+
+              <!-- Jawa -->
+              <g id="map-jawa" data-region="jawa">
+                <path d="M 148,292 L 200,278 L 268,272 L 338,270 L 392,276 L 422,288 L 418,308 L 382,318 L 315,322 L 250,320 L 184,316 L 148,306 Z"/>
+                <text x="285" y="300" class="map-label" text-anchor="middle" font-size="9" fill="rgba(240,235,225,0.45)" font-family="Inter, sans-serif" font-weight="500" letter-spacing="1" pointer-events="none">JAWA</text>
+              </g>
+
+              <!-- Kalimantan -->
+              <g id="map-kalimantan" data-region="kalimantan">
+                <path d="M 295,98 L 358,80 L 422,78 L 478,94 L 512,118 L 528,155 L 522,195 L 508,232 L 478,260 L 442,274 L 400,280 L 364,272 L 334,255 L 312,222 L 298,188 L 290,148 Z"/>
+                <text x="408" y="185" class="map-label" text-anchor="middle" font-size="9" fill="rgba(240,235,225,0.45)" font-family="Inter, sans-serif" font-weight="500" letter-spacing="1" pointer-events="none">KALIMANTAN</text>
+              </g>
+
+              <!-- Sulawesi -->
+              <g id="map-sulawesi" data-region="sulawesi">
+                <path d="M 574,98 L 600,86 L 622,95 L 622,125 L 615,155 L 635,183 L 655,210 L 658,235 L 640,248 L 622,238 L 608,218 L 598,238 L 582,252 L 565,248 L 558,228 L 568,205 L 555,180 L 548,155 L 548,125 L 555,103 Z"/>
+                <text x="600" y="180" class="map-label" text-anchor="middle" font-size="8" fill="rgba(240,235,225,0.45)" font-family="Inter, sans-serif" font-weight="500" letter-spacing="1" pointer-events="none">SULAWESI</text>
+              </g>
+
+              <!-- Bali & Nusa Tenggara -->
+              <g id="map-bali-nt" data-region="bali-nt">
+                <path d="M 430,298 L 460,290 L 482,295 L 483,313 L 458,322 L 430,315 Z"/>
+                <path d="M 487,292 L 525,285 L 552,290 L 562,303 L 543,315 L 508,315 L 487,307 Z"/>
+                <path d="M 566,295 L 598,290 L 616,298 L 613,312 L 582,317 L 564,310 Z"/>
+                <path d="M 620,298 L 648,292 L 660,302 L 650,314 L 619,313 Z"/>
+                <text x="530" y="338" class="map-label" text-anchor="middle" font-size="7.5" fill="rgba(240,235,225,0.45)" font-family="Inter, sans-serif" font-weight="500" letter-spacing="0.5" pointer-events="none">BALI &amp; NUSA TENGGARA</text>
+              </g>
+
+              <!-- Maluku -->
+              <g id="map-maluku" data-region="maluku">
+                <path d="M 686,120 L 702,112 L 715,122 L 712,140 L 694,145 L 683,135 Z"/>
+                <path d="M 700,152 L 718,145 L 730,155 L 726,173 L 709,178 L 697,168 Z"/>
+                <path d="M 718,184 L 734,177 L 745,187 L 741,204 L 724,208 L 714,200 Z"/>
+                <path d="M 742,118 L 760,110 L 773,122 L 768,140 L 750,145 L 739,135 Z"/>
+                <path d="M 758,152 L 778,145 L 792,156 L 787,175 L 768,180 L 755,170 Z"/>
+                <path d="M 740,215 L 755,208 L 765,217 L 762,232 L 746,236 L 737,228 Z"/>
+                <text x="730" y="255" class="map-label" text-anchor="middle" font-size="8" fill="rgba(240,235,225,0.45)" font-family="Inter, sans-serif" font-weight="500" letter-spacing="0.5" pointer-events="none">MALUKU</text>
+              </g>
+
+              <!-- Papua -->
+              <g id="map-papua" data-region="papua">
+                <path d="M 795,103 L 848,86 L 900,82 L 942,94 L 970,115 L 977,146 L 972,182 L 957,218 L 930,250 L 898,270 L 860,280 L 820,274 L 790,252 L 778,218 L 775,182 L 780,145 Z"/>
+                <text x="877" y="182" class="map-label" text-anchor="middle" font-size="9" fill="rgba(240,235,225,0.45)" font-family="Inter, sans-serif" font-weight="500" letter-spacing="1" pointer-events="none">PAPUA</text>
+              </g>
+
+            </svg>
+          </div>
+
+          <!-- Tooltip Panel -->
+          <div id="map-tooltip" role="region" aria-live="polite" aria-label="Detail dampak penjajahan wilayah yang dipilih">
+            <div class="map-instructions">
+              <p>Klik wilayah pada peta untuk melihat dampak penjajahan di daerah tersebut.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         LEGACY SECTION
+         ==================================================== -->
+    <section id="legacy" aria-labelledby="legacy-title">
+      <div class="container">
+
+        <span class="section-label" data-aos="fade-up">Hingga Hari Ini</span>
+        <h2 class="section-title" id="legacy-title" data-aos="fade-up" data-aos-delay="60">
+          <!-- Diisi oleh JS -->
+          Warisan yang Masih Terasa
+        </h2>
+        <p class="text-secondary" style="margin-bottom: 48px; max-width: 580px; font-size: 0.95rem;" data-aos="fade-up" data-aos-delay="120">
+          Empat abad penjajahan tidak berakhir begitu saja pada 17 Agustus 1945. Jejak-jejaknya masih hadir dalam berbagai aspek kehidupan Indonesia modern.
+        </p>
+
+        <div class="legacy-grid" id="legacy-grid">
+          <!-- Diisi oleh JS -->
+        </div>
+
+        <div class="legacy-closing" id="legacy-closing" data-aos="fade-up">
+          <p class="legacy-closing-text">
+            <!-- Diisi oleh JS -->
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+         REFERENCES SECTION
+         ==================================================== -->
+    <section id="references" aria-labelledby="references-title">
+      <div class="container">
+
+        <span class="section-label" data-aos="fade-up">Daftar Pustaka</span>
+        <h2 class="section-title" id="references-title" data-aos="fade-up" data-aos-delay="60">
+          Sumber &amp; Referensi
+        </h2>
+
+        <ul class="references-list" id="references-list" aria-label="Daftar referensi dan sumber">
+          <!-- Diisi oleh JS -->
+        </ul>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p class="footer-logo">Jejak Zaman</p>
+      <p class="footer-text">
+        Dibuat sebagai Tugas Mata Pelajaran Sejarah &mdash; SMK Wikrama &middot; Tahun Ajaran 2025/2026
+      </p>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- AOS.js -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Project JS (order matters: Timeline & Map must be defined before main.js calls them) -->
+  <script defer src="./js/timeline.js"></script>
+  <script defer src="./js/map.js"></script>
+  <script defer src="./js/scroll-effects.js"></script>
+  <script defer src="./js/main.js"></script>
+
+</body>
+</html>

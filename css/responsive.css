@@ -1,0 +1,255 @@
+/* ============================================================
+   JEJAK ZAMAN — Responsive Design
+   ============================================================ */
+
+/* === Tablet: max-width 1023px === */
+@media (max-width: 1023px) {
+
+  #side-nav {
+    display: none;
+  }
+
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .era-overview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tab-content-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .stat-cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .stat-card {
+    flex: 1;
+    min-width: 160px;
+  }
+
+  .map-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  #map-tooltip {
+    position: relative;
+    top: auto;
+  }
+
+  .legacy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 0 24px;
+  }
+
+  section {
+    padding: 96px 0;
+  }
+
+  .timeline-wrapper {
+    padding-left: 48px;
+  }
+
+}
+
+/* === Mobile: max-width 767px === */
+@media (max-width: 767px) {
+
+  :root {
+    --section-padding-y: 72px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  /* Hero */
+  .hero-title.display-title {
+    font-size: clamp(2.8rem, 12vw, 4rem);
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .hero-cta {
+    padding: 14px 28px;
+    font-size: 0.8rem;
+  }
+
+  .hero-era-pills {
+    gap: 6px;
+  }
+
+  .era-pill {
+    font-size: 0.6rem;
+    padding: 4px 10px;
+  }
+
+  /* Introduction */
+  .intro-text {
+    font-size: 0.95rem;
+  }
+
+  .era-overview-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .era-overview-card {
+    padding: 18px 14px;
+  }
+
+  .era-overview-name {
+    font-size: 0.85rem;
+  }
+
+  /* Timeline */
+  .timeline-wrapper {
+    padding-left: 32px;
+  }
+
+  .era-node {
+    left: -40px;
+    width: 12px;
+    height: 12px;
+    top: 90px;
+  }
+
+  .era-section {
+    padding: 60px 0 72px;
+  }
+
+  .era-name {
+    font-size: clamp(1.6rem, 7vw, 2.2rem);
+  }
+
+  /* Tabs */
+  .tab-list {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap;
+    padding-bottom: 0;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .tab-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tab-btn {
+    padding: 10px 16px;
+    font-size: 0.72rem;
+    white-space: nowrap;
+    min-width: auto;
+  }
+
+  /* Tab content */
+  .tab-content-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .stat-cards {
+    flex-direction: column;
+  }
+
+  .stat-value {
+    font-size: clamp(1.6rem, 8vw, 2.2rem);
+  }
+
+  /* Map */
+  #map-tooltip {
+    border-radius: 12px 12px 0 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: auto;
+    transform: translateY(100%);
+    max-height: 70vh;
+    overflow-y: auto;
+    z-index: var(--z-tooltip);
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+  }
+
+  #map-tooltip.visible {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  /* Legacy */
+  .legacy-closing {
+    padding: 36px 24px;
+  }
+
+  .legacy-closing::before {
+    top: -20px;
+    font-size: 5rem;
+  }
+
+  /* Back to top */
+  #back-to-top {
+    bottom: 24px;
+    right: 16px;
+    width: 44px;
+    height: 44px;
+  }
+
+  /* Section titles */
+  .section-title {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+
+}
+
+/* === Small Mobile: max-width 374px === */
+@media (max-width: 374px) {
+
+  .hero-title.display-title {
+    font-size: 2.5rem;
+  }
+
+  .tab-btn {
+    font-size: 0.68rem;
+    padding: 8px 12px;
+  }
+
+  .stat-value {
+    font-size: 1.8rem;
+  }
+
+  .era-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .era-summary {
+    font-size: 0.875rem;
+  }
+
+}
+
+/* === Desktop Large: min-width 1440px === */
+@media (min-width: 1440px) {
+
+  .container {
+    padding: 0 48px;
+  }
+
+}
